@@ -138,3 +138,7 @@ A stolen credential, bypassed external origin, compromised host or stolen owner
 token remains a risk. Passing tests do not make it production-secure. The
 repository owner must choose a project license before redistribution; research
 licenses do not automatically license this independent product.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
